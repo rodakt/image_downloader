@@ -1,0 +1,5 @@
+# Wyszukiwarka obrazów — pakiet przemianowano z duckduckgo_search na ddgs.
+# Kod działa z którymkolwiek; preferowany nowy:
+ddgs
+httpx
+pillow

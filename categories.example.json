@@ -1,0 +1,5 @@
+[
+  {"query": "cumulus cloud", "folder": "cumulus"},
+  {"query": "stratus cloud", "folder": "stratus"},
+  {"query": "cirrus cloud", "folder": "cirrus"}
+]
